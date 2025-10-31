@@ -1,0 +1,9 @@
+node_modules
+dist
+.vscode
+.husky
+*.lock
+*.log
+coverage
+.env
+.env.local
